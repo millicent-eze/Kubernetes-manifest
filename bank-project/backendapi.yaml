@@ -31,8 +31,8 @@ spec:
         - name: DB_NAME
           valueFrom:
             configMapKeyRef:
-              name: bank-config
-              key: DB_NAME
+            name: bank-config
+            key: DB_NAME
 
         - name: DB_USERNAME
           valueFrom:
