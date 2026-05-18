@@ -1,5 +1,6 @@
 apiVersion: apps/v1
 kind: Deployment
+
 metadata:
   name: bank-backend-deployment
 
@@ -18,7 +19,10 @@ spec:
     spec:
       containers:
         - name: bank-backend-container
-          image: 205714231212.dkr.ecr.us-east-1.amazonaws.com/bank-backendapi
+
+          image: 205714231212.dkr.ecr.us-east-1.amazonaws.com/bank-backendapi:latest
+
+          imagePullPolicy: Always
 
           ports:
             - containerPort: 8080
