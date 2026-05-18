@@ -19,7 +19,10 @@ spec:
     spec:
       containers:
         - name: bank-backend-container
-          image: 205714231212.dkr.ecr.us-east-1.amazonaws.com/bank-backendapi:latest
+
+          image: 205714231212.dkr.ecr.us-east-1.amazonaws.com/bank-backendapi:20
+
+          imagePullPolicy: Always
 
           ports:
             - containerPort: 8080
